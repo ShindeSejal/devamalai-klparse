@@ -1,0 +1,4 @@
+source_file,line_no,reason,raw_line
+C01_2026-11-13_M.kl3,11,bad_checksum,R|0004|G0133|10:09|12.01|86.8|2.0|C|0C
+C01_2026-11-13_M.kl3,16,duplicate_token,R|0007|G0182|10:13|40.57|75.6|1.4|C|06
+C01_2026-11-13_M.kl3,17,cancelled,R|0009|G0198|10:15|19.33|67.3|5.1|C|0C
