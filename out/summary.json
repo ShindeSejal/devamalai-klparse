@@ -1,0 +1,23 @@
+{
+  "files_read": 32,
+  "records_accepted": 1738,
+  "kg_accepted": 39541.94,
+  "rejected": {
+    "malformed": 6,
+    "bad_checksum": 12,
+    "duplicate_token": 8,
+    "unknown_grower": 6,
+    "inactive_grower": 4,
+    "qty_out_of_range": 5,
+    "flc_out_of_range": 5,
+    "moisture_out_of_range": 4,
+    "cancelled": 11
+  },
+  "ignored_lines": 15,
+  "truncated_files": [
+    "C07_2026-11-15_E.kl3"
+  ],
+  "count_mismatch_files": [
+    "C03_2026-11-14_E.kl3"
+  ]
+}
